@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi everyone, I'm RuddyChupacabraOfAmpleness
 
-<!--
-**RuddyChupacabraOfAmpleness/RuddyChupacabraOfAmpleness** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer · TypeScript & Next.js
 
-Here are some ideas to get you started:
+I'm a technical writer. Powered by coffee and curiosity. Writing from Amsterdam, Netherlands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## On my radar
+
+- CLI design
+- self-hosting
+- developer tooling
+
+## Random fact
+
+- ⚡ I learned Git before I learned HTML.
+
+## Who am I
+
+- 🗣️ Speaks Dutch, Turkish & a bit of Thai
+- 🔭 Currently building a tool that scratches my own itch
+- 💬 Ask me about clean code
+- 📍 Based in Amsterdam, Netherlands
+
+## Toolbox
+
+- Swift & iOS
+- JavaScript
+- Scala
+- Python, Go & Rust
+- Kotlin & Android
+- Python & pandas
+- Java
+
+## Currently
+
+- 📚 Learning Bash and Julia
+- 🔨 Building an open-source library
